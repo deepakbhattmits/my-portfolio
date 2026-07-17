@@ -1,0 +1,10 @@
+{
+  "IndexPage": {
+    "title": "Saluton, mi estas programarinĝeniero",
+    "description": "Bonvenon al mia evoluiga portfolio-aplikaĵo konstruita per Next.js."
+  },
+  "ThemeSwitcher": {
+    "switchToLight": "Cambiar a modo claro",
+    "switchToDark": "Cambiar a modo oscuro"
+  }
+}

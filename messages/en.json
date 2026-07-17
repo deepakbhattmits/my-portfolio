@@ -1,0 +1,10 @@
+{
+    "IndexPage": {
+        "title": "Hello, I'm a Software Engineer",
+        "description": "Welcome to my development portfolio application built using Next.js."
+    },
+    "ThemeSwitcher": {
+        "switchToLight": "Switch to light mode",
+        "switchToDark": "Switch to dark mode"
+    }
+}

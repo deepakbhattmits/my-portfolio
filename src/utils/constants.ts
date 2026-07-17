@@ -1,0 +1,1 @@
+export const USER_PIC = 'https://avatars.githubusercontent.com/u/19524332?v=4&size=500';
