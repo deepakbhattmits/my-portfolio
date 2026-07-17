@@ -1,5 +1,5 @@
-import FolioTheme from "../components/FolioTheme";
+import ThemePage from "../components/ThemePage";
 
 export default function Home() {
-  return <FolioTheme />;
+  return <ThemePage />;
 }

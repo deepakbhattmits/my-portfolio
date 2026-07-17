@@ -5,11 +5,12 @@ import { BlogSection } from "./BlogSection";
 import { ContactSection } from "./ContactSection";
 import { HeroSection } from "./HeroSection";
 import { ReviewSection } from "./ReviewSection";
+import SearchComponent from "./SearchComponent";
 import { ServiceSection } from "./ServiceSection";
 import { WorkSection } from "./WorkSection";
 
 
-export default function FolioTheme() {
+export default function ThemePage() {
 
 
     return (
@@ -34,6 +35,8 @@ export default function FolioTheme() {
 
             {/* CONTACT */}
             <ContactSection />
+            {/*DEBOUNCE */}
+            <SearchComponent />
         </div>
     );
 }
